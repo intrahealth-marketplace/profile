@@ -1,0 +1,18 @@
+{
+    "displayName": "RMH Urgent DVT US Referral Cover Sheet",
+    "healthRegion": "Provincial",
+    "jurisdiction": "BC",
+    "language": "English",
+    "versionHistory": [
+        {
+            "version": 1,
+            "date": "2026-12-04T12:00:00.000Z",
+            "comments": ""
+        }
+    ],
+    "intrahealthId": "",
+    "healthRegionId": "",
+    "created": "2026-12-04T12:00:00.000Z",
+    "modified": "2026-12-04T12:00:00.000Z",
+    "uploaded": "2026-12-04T12:00:00.000Z"
+}
