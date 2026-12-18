@@ -1,0 +1,17 @@
+{
+    "displayName": "Horizon - Blood Glucose Point of Care Testing - Primary Health Care - HHN-DIR-40109",
+    "healthRegion": "Provincial",
+    "jurisdiction": "NB",
+    "language": "English",
+    "versionHistory": [{
+            "version": 1,
+            "date": "2026-12-18T12:00:00.000Z",
+            "comments": ""
+        }
+    ],
+    "intrahealthId": "",
+    "healthRegionId": "",
+    "created": "2026-12-18T12:00:00.000Z",
+    "modified": "2026-12-18T12:00:00.000Z",
+    "uploaded": "2026-12-18T12:00:00.000Z"
+}
